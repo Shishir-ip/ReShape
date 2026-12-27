@@ -8,11 +8,10 @@
 
 <br><br>
 
-[![Release](https://img.shields.io/github/v/release/Shishir-ip/ReShape?color=E53935&label=release)](https://github.com/Shishir-ip/ReShape/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Shishir-ip/ReShape/total?color=E53935)](https://github.com/Shishir-ip/ReShape/releases)
-![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-E53935)
-![Size](https://img.shields.io/badge/APK-~7%20MB-E53935)
-![License](https://img.shields.io/badge/license-Proprietary-lightgrey)
+[![Release](assets/badges/release.svg)](https://github.com/Shishir-ip/ReShape/releases/latest)
+[![Platform](assets/badges/platform.svg)](https://github.com/Shishir-ip/ReShape/releases/latest)
+[![Size](assets/badges/size.svg)](https://github.com/Shishir-ip/ReShape/releases/latest)
+[![License](assets/badges/license.svg)](LICENSE)
 
 **Your files, reshaped.** A fast, private, all-in-one file toolkit for Android —
 convert, scan, resize and organize documents and images, entirely on your device.
