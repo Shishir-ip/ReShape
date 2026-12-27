@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 108 108">
+  <!-- ReShape logo — © Shishir (github.com/Shishir-ip) -->
+  <path d="M28,6 h52 a22,22 0 0 1 22,22 v52 a22,22 0 0 1 -22,22 h-52 a22,22 0 0 1 -22,-22 v-52 a22,22 0 0 1 22,-22 z" fill="#E53935"/>
+  <path d="M42,74 L42,34 L57,34 A11,11 0 0 1 57,56 L42,56 M54,56 L67,74" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

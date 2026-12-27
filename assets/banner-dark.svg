@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <!-- ReShape banner (dark) — © Shishir (github.com/Shishir-ip) -->
+  <rect width="1280" height="320" rx="24" fill="#161213"/>
+  <rect x="1" y="1" width="1278" height="318" rx="23" fill="none" stroke="#2C2224" stroke-width="2"/>
+  <rect x="0" y="0" width="10" height="320" rx="5" fill="#E53935"/>
+  <g transform="translate(72,72) scale(1.63)">
+    <path d="M28,6 h52 a22,22 0 0 1 22,22 v52 a22,22 0 0 1 -22,22 h-52 a22,22 0 0 1 -22,-22 v-52 a22,22 0 0 1 22,-22 z" fill="#E53935"/>
+    <path d="M42,74 L42,34 L57,34 A11,11 0 0 1 57,56 L42,56 M54,56 L67,74" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="292" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#F5F0F1">ReShape</text>
+  <text x="294" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#A89FA1">Your files, reshaped. Convert, scan, resize and organize — on device.</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="600">
+    <rect x="294" y="224" width="118" height="40" rx="20" fill="#3A2325"/>
+    <text x="353" y="250" fill="#FF8A80" text-anchor="middle">PDF tools</text>
+    <rect x="424" y="224" width="138" height="40" rx="20" fill="#3A2325"/>
+    <text x="493" y="250" fill="#FF8A80" text-anchor="middle">Image tools</text>
+    <rect x="574" y="224" width="150" height="40" rx="20" fill="#3A2325"/>
+    <text x="649" y="250" fill="#FF8A80" text-anchor="middle">Doc scanner</text>
+    <rect x="736" y="224" width="128" height="40" rx="20" fill="#3A2325"/>
+    <text x="800" y="250" fill="#FF8A80" text-anchor="middle">Converters</text>
+  </g>
+  <text x="1216" y="292" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#7A7173" text-anchor="end">by Shishir</text>
+</svg>
