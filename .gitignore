@@ -12,3 +12,5 @@ HANDOFF.md
 captures/
 .externalNativeBuild/
 .cxx/
+.qoder-input-images/
+.verify_*.png

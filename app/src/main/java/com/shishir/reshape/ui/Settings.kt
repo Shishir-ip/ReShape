@@ -96,7 +96,7 @@ fun SettingsScreen(nav: NavController) {
                                 checking = false
                                 result.fold(
                                     onSuccess = { if (it != null) foundUpdate = it else upToDate = true },
-                                    onFailure = { checkError = "Couldn't reach GitHub. Check your connection." },
+                                    onFailure = { e -> checkError = if (e is IllegalStateException) e.message else "Couldn't reach GitHub. Check your connection." },
                                 )
                             }
                         },

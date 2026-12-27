@@ -49,6 +49,8 @@ object Updater {
         conn.readTimeout = 12000
         try {
             if (conn.responseCode == 404) return@withContext null
+            if (conn.responseCode == 403 || conn.responseCode == 429)
+                throw IllegalStateException("GitHub is busy right now. Try again in a few minutes.")
             if (conn.responseCode != 200) throw IllegalStateException("Server returned ${conn.responseCode}")
             val json = JSONObject(conn.inputStream.bufferedReader().readText())
             if (json.optBoolean("draft") || json.optBoolean("prerelease")) return@withContext null
